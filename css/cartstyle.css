@@ -1,0 +1,410 @@
+/* ==========================================================================
+   SCOPED PAGE CONTAINER
+   All rules are scoped under .cart-page (in form.php) so they do not
+   override Bootstrap (bootstrap.min.css), navbar.php, or footer.php.
+   ========================================================================== */
+.cart-page {
+    font-family: Arial, sans-serif;
+    background: #faf9f5;
+    color: #252820;
+    box-sizing: border-box;
+}
+
+/* Ensure predictable box sizing only inside the menu/cart wrapper */
+.cart-page *,
+.cart-page *::before,
+.cart-page *::after {
+    box-sizing: border-box;
+}
+
+/* Reset Bootstrap Reboot default heading/paragraph margins inside .cart-page */
+.cart-page h1,
+.cart-page h2,
+.cart-page h3,
+.cart-page h4,
+.cart-page p {
+    margin: 0;
+}
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+.cart-page .hero {
+    min-height: 460px;
+    padding: 60px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: #183e2b;
+    color: white;
+}
+
+/* Limit hero copy width so text stays readable beside the hero image */
+.cart-page .hero-content {
+    max-width: 500px;
+}
+
+/* Shared uppercase accent label used in both hero and menu headings */
+.cart-page .subtitle {
+    color: #c58b42;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.cart-page .hero h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+/* Style body copy in the hero without overriding .subtitle */
+.cart-page .hero-content > p:not(.subtitle) {
+    color: #d9e2db;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Primary call-to-action button scrolling down to #menu */
+.cart-page .hero-btn {
+    display: inline-block;
+    background: #c58b42;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cart-page .hero-btn:hover {
+    background: #a97330;
+}
+
+/* Rounded frame for the right-side hero photo */
+.cart-page .hero-image {
+    width: 45%;
+    height: 340px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.cart-page .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ==========================================================================
+   MENU SECTION & HEADING
+   ========================================================================== */
+.cart-page .menu-section {
+    padding: 75px 10%;
+}
+
+.cart-page .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+/* Menu cart trigger button and item count badge */
+.cart-page .cart-btn {
+    background: #183e2b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.cart-page .cart-btn:hover {
+    background: #c58b42;
+}
+
+.cart-page #cart-count {
+    background: #c58b42;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-left: 6px;
+    font-size: 13px;
+}
+
+.cart-page .section-heading h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.cart-page .section-heading p:not(.subtitle) {
+    color: #777;
+}
+
+/* ==========================================================================
+   CATEGORY FILTER BUTTONS
+   ========================================================================== */
+.cart-page .categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.cart-page .category-btn {
+    border: 1px solid #ddd;
+    background: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Highlight hovered or currently selected category pill */
+.cart-page .category-btn:hover,
+.cart-page .category-btn.active {
+    background: #183e2b;
+    color: white;
+    border-color: #183e2b;
+}
+
+/* ==========================================================================
+   FOOD GRID & CARDS
+   ========================================================================== */
+.cart-page .food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.cart-page .food-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+/* Subtle lift effect on card hover */
+.cart-page .food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+}
+
+.cart-page .food-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.cart-page .food-info {
+    padding: 20px;
+}
+
+.cart-page .food-info h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+/* Keep card descriptions uniform in height across grid rows */
+.cart-page .food-info p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.cart-page .food-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 18px;
+}
+
+.cart-page .food-price {
+    font-size: 19px;
+    font-weight: bold;
+    color: #183e2b;
+}
+
+.cart-page .add-btn {
+    border: none;
+    background: #183e2b;
+    color: white;
+    padding: 11px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cart-page .add-btn:hover {
+    background: #c58b42;
+}
+
+/* ==========================================================================
+   CART OVERLAY & SLIDE-OUT DRAWER
+   z-index 1050/1051 keeps the cart above Bootstrap navbars and dropdowns.
+   ========================================================================== */
+.cart-page .cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 1050;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+/* Revealed when JS toggles .show on #cart-overlay */
+.cart-page .cart-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Off-screen drawer panel that slides in from the right */
+.cart-page .cart-panel {
+    position: fixed;
+    right: -420px;
+    top: 0;
+    width: 400px;
+    max-width: 100%;
+    height: 100vh;
+    background: white;
+    z-index: 1051;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+/* Revealed when JS toggles .show on #cart-panel */
+.cart-page .cart-panel.show {
+    right: 0;
+}
+
+.cart-page .cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-page .close-btn {
+    border: none;
+    background: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Scrollable list area between cart header and footer */
+.cart-page .cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding-top: 20px;
+}
+
+.cart-page .empty-cart {
+    text-align: center;
+    color: #888;
+    margin-top: 50px;
+}
+
+/* Individual item row inside the cart */
+.cart-page .cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-page .cart-item h4 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.cart-page .cart-item p {
+    color: #183e2b;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.cart-page .quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cart-page .quantity-controls button {
+    width: 27px;
+    height: 27px;
+    border: none;
+    background: #eee;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Pinned cart summary and checkout action */
+.cart-page .cart-footer {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.cart-page .cart-total {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.cart-page .checkout-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #183e2b;
+    color: white;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+/* Tablet: switch food grid to 2 columns and tighten hero padding */
+@media (max-width: 900px) {
+    .cart-page .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cart-page .hero {
+        padding: 50px 6%;
+    }
+}
+
+/* Mobile: stack hero vertically and switch food grid to 1 column */
+@media (max-width: 600px) {
+    .cart-page .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-page .hero-image {
+        width: 100%;
+        height: 240px;
+    }
+
+    .cart-page .menu-section {
+        padding: 50px 5%;
+    }
+
+    .cart-page .food-grid {
+        grid-template-columns: 1fr;
+    }
+}

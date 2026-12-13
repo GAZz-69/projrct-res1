@@ -1,0 +1,259 @@
+/* ADMIN PAGE */
+.admin-page {
+    font-family: Arial, sans-serif;
+    background: #faf9f5;
+    color: #252820;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.admin-page *,
+.admin-page *::before,
+.admin-page *::after {
+    box-sizing: border-box;
+}
+
+/* HEADER */
+.admin-page .admin-header {
+    background: #183e2b;
+    color: white;
+    padding: 45px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.admin-page .admin-subtitle {
+    color: #c58b42;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.admin-page .admin-header h1 {
+    font-size: 38px;
+    margin: 0 0 10px;
+}
+
+.admin-page .admin-header p:last-child {
+    color: #d9e2db;
+}
+
+.admin-page .back-btn {
+    background: #c58b42;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.admin-page .back-btn:hover {
+    background: #a97330;
+    color: white;
+}
+
+/* MAIN CONTAINER */
+.admin-page .admin-container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* CARDS */
+.admin-page .admin-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+.admin-page .card-heading {
+    margin-bottom: 25px;
+}
+
+.admin-page .card-heading h2 {
+    color: #183e2b;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.admin-page .card-heading p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* FORM */
+.admin-page .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-page .form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.admin-page .form-group input,
+.admin-page .form-group textarea,
+.admin-page .form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+.admin-page .form-group input:focus,
+.admin-page .form-group textarea:focus,
+.admin-page .form-group select:focus {
+    border-color: #183e2b;
+}
+
+.admin-page .form-group textarea {
+    resize: vertical;
+}
+
+.admin-page .form-row {
+    display: flex;
+    gap: 20px;
+}
+
+/* BUTTONS */
+.admin-page .form-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.admin-page .primary-btn {
+    background: #183e2b;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.admin-page .primary-btn:hover {
+    background: #c58b42;
+}
+
+.admin-page .cancel-btn {
+    background: #eee;
+    color: #333;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.admin-page #form-message,
+.admin-page #table-message {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* TABLE */
+.admin-page .food-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.admin-page .food-table th {
+    background: #183e2b;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.admin-page .food-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.admin-page .food-table tr:hover td {
+    background: #faf9f5;
+}
+
+/* STATUS */
+.admin-page .available,
+.admin-page .unavailable {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.admin-page .available {
+    background: #e1f3e5;
+    color: #24733a;
+}
+
+.admin-page .unavailable {
+    background: #fbe5e5;
+    color: #a52a2a;
+}
+
+/* ACTION BUTTONS */
+.admin-page .edit-btn,
+.admin-page .delete-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 2px;
+}
+
+.admin-page .edit-btn {
+    background: #c58b42;
+    color: white;
+}
+
+.admin-page .delete-btn {
+    background: #a52a2a;
+    color: white;
+}
+
+.admin-page button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .admin-page .admin-container {
+        width: 92%;
+    }
+
+    .admin-page .admin-header {
+        padding: 35px 5%;
+    }
+
+    .admin-page .admin-header h1 {
+        font-size: 30px;
+    }
+
+    .admin-page .admin-card {
+        padding: 20px;
+    }
+
+    .admin-page .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}

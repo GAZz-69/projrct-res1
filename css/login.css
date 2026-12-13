@@ -1,0 +1,25 @@
+.login_img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display:flex
+    
+}
+body {
+  /* Set image path */
+  background-image: url('lib/upload/school_back.jpg');
+  /* Scale image to cover entire viewport */
+  background-size: cover;
+
+  /* Center the image within the element */
+  background-position: center center;
+
+  /* Prevent image from repeating */
+  background-repeat: no-repeat;
+
+  /* Keep background fixed during scroll (optional) */
+  background-attachment: fixed;
+
+  /* Fallback background color while image loads */
+  background-color: #1a1a1a;
+}
