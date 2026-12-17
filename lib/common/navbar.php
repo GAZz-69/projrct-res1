@@ -18,7 +18,7 @@ $current_page = basename($_SERVER['PHP_SELF'], '.php');
             <a class="nav-link<?php echo ($current_page == 'features') ? ' active' : ''; ?>" href="Our_class.php">Our Class</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link<?php echo ($current_page == 'form') ? ' active' : ''; ?>" href="form.php">Menu</a>
+            <a class="nav-link" href="Menu/index.php">Menu</a>
           </li>
           <li class="nav-item">
             <a class="nav-link<?php echo ($current_page == 'about') ? ' active' : ''; ?>" href="about.php">About</a>

@@ -10,17 +10,17 @@ class Main{
 
     //db credentials as parameters
     public function __construct($server, $user, $password, $database){
-        //$this->connObj = new Connection("localhost", "root", "", "db_testsystem");
-        $this->connObj = new Connection(
-            $server, 
-            $user, 
-            $password, 
-            $database
-            );
-        $this->dbresult = $this->connObj->Conn();
+        $this->connObj = new Connection("localhost", "root", "", "db_testsystem");
+        // $this->connObj = new Connection(
+        //     $server, 
+        //     $user, 
+        //     $password, 
+        //     $database
+        //     );
+        // $this->dbresult = $this->connObj->Conn();
 
-        //$this->connObj = $this->connObj->Conn();
-        //return ($this->dbresult);
+        $this->connObj = $this->connObj->Conn();
+        return ($this->dbresult);
 
     }
 }

@@ -1,4 +1,4 @@
-const FOOD_API = "../lib/routes/food/";
+const FOOD_API = "../routes/food/";
 
 // Load all food items
 async function loadAdminFood() {

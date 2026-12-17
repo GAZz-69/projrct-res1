@@ -4,16 +4,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>restourent</title>
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <title>Tasty Table | Menu</title>
     <link rel="stylesheet" href="css/cartstyle.css">
-    <?php include 'lib/common/body.php'; ?>
-
 </head>
 
 <body>
-    <?php include 'lib/common/navbar.php'; ?>
-    <div class="cart-page">
+
+    <!-- Standalone Restaurant Navbar -->
+    <header class="navbar">
+        <a href="#" class="logo">Tasty<span>Table</span></a>
+
+        <nav class="nav-links">
+            <a href="#">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button type="button" class="cart-btn" onclick="toggleCart()">
+            🛒 Cart <span id="cart-count">0</span>
+        </button>
+    </header>
+
     <!-- Hero Section -->
     <section class="hero">
 
@@ -38,60 +49,48 @@
 
     </section>
 
-
     <!-- Menu Section -->
     <main id="menu" class="menu-section">
 
         <div class="section-heading">
-
             <div>
                 <p class="subtitle">EXPLORE OUR FOOD</p>
                 <h2>Our Menu</h2>
                 <p>Find something delicious for every craving.</p>
             </div>
-
-            <button type="button" class="cart-btn" onclick="toggleCart()">
-                🛒 Cart <span id="cart-count">0</span>
-            </button>
-
         </div>
-
 
         <!-- Categories -->
         <div class="categories">
 
-            <button class="category-btn active" onclick="filterFood('All', this)">
+            <button type="button" class="category-btn active" onclick="filterFood('All', this)">
                 All
             </button>
 
-            <button class="category-btn" onclick="filterFood('Burgers', this)">
+            <button type="button" class="category-btn" onclick="filterFood('Burgers', this)">
                 🍔 Burgers
             </button>
 
-            <button class="category-btn" onclick="filterFood('Pizza', this)">
+            <button type="button" class="category-btn" onclick="filterFood('Pizza', this)">
                 🍕 Pizza
             </button>
 
-            <button class="category-btn" onclick="filterFood('Drinks', this)">
+            <button type="button" class="category-btn" onclick="filterFood('Drinks', this)">
                 🥤 Drinks
             </button>
 
-            <button class="category-btn" onclick="filterFood('Desserts', this)">
+            <button type="button" class="category-btn" onclick="filterFood('Desserts', this)">
                 🍰 Desserts
             </button>
 
         </div>
 
-
         <!-- Food Cards -->
         <div id="food-container" class="food-grid">
-
             <!-- JavaScript loads food cards here -->
-
         </div>
 
     </main>
-
 
     <!-- Shopping Cart -->
     <div id="cart-overlay" class="cart-overlay" onclick="toggleCart()"></div>
@@ -102,7 +101,7 @@
 
             <h2>Your Cart 🛒</h2>
 
-            <button onclick="toggleCart()" class="close-btn">
+            <button type="button" onclick="toggleCart()" class="close-btn" aria-label="Close cart">
                 ✕
             </button>
 
@@ -119,19 +118,23 @@
                 <strong id="cart-total">Rs. 0.00</strong>
             </div>
 
-            <button class="checkout-btn">
+            <button type="button" class="checkout-btn">
                 Proceed to Checkout →
             </button>
 
         </div>
 
     </aside>
-    </div>
+
+    <!-- Standalone Restaurant Footer -->
+    <footer id="contact">
+        <h3>Tasty Table</h3>
+        <p>Freshly prepared meals delivered straight to your table.</p>
+        <p>© 2026 Tasty Table. All Rights Reserved.</p>
+    </footer>
+
     <script src="js/menu.js"></script>
-    <?php include 'lib/common/footer.php'; ?>
-    
 
 </body>
-
 
 </html>

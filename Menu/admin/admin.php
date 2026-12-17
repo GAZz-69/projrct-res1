@@ -31,7 +31,7 @@
             <p>Manage your restaurant menu and food availability.</p>
         </div>
 
-        <a href="../form.php" class="back-btn">
+        <a href="../index.php" class="back-btn">
             View Customer Menu
         </a>
 

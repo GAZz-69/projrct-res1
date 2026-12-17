@@ -25,8 +25,9 @@
 
             //create a new mysqli object using stored db details
             $conn = new mysqli($this->server, $this->user, $this->password, $this->database);
-            //$result = ($conn)?null:$conn;
-            //return ($result); 
+            
+            $result = ($conn)?null:$conn;
+            return ($result); 
 
             //check connection
             if($conn->connect_error){

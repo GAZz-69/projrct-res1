@@ -16,14 +16,14 @@ const FALLBACK_FOOD_IMAGE =
 
 /* ==========================================================================
    GET FOOD FROM DATABASE
-   Fetches menu items as JSON from get_food.php and renders them.
+   Fetches menu items as JSON from Menu/routes/food/get_food.php and renders them.
    ========================================================================== */
 async function loadFood() {
 
     try {
 
-        // Send request to PHP
-        const response = await fetch("lib/routes/food/get_food.php");
+        // Send request to local Menu food route
+        const response = await fetch("routes/food/get_food.php");
 
         // Convert response into JSON
         const data = await response.json();
@@ -99,6 +99,8 @@ function displayFood(items) {
             "Rs. " + Number(food.price).toLocaleString("en-LK");
 
         const button = document.createElement("button");
+
+        button.type = "button";
 
         button.className = "add-btn";
 
